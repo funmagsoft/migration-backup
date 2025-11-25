@@ -1,0 +1,21 @@
+MIGRATION BACKUP - Phase 0
+============================
+
+Data utworzenia: 2025-11-25
+Lokalizacja: /Users/marek/workspace/migracja-oe/migration-backup/phase0/
+
+UWAGA: Ten backup jest LOKALNY (nie jest commitowany do żadnego repo git).
+
+Zawartość backupu:
+------------------
+✅ build-and-deploy.yml       - z github-actions-templates
+✅ greeting-cicd.yml           - z greeting-service
+✅ hello-cicd.yml              - z hello-service
+✅ README.md                   - instrukcja rollbacku
+
+Aby przywrócić:
+---------------
+Zobacz phase0/README.md
+
+BACKUP JEST AKTYWNY I GOTOWY DO UŻYCIA.
+
