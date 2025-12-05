@@ -80,7 +80,7 @@ This repository manages Azure infrastructure for microservices deployed in AKS u
 ## Repository Structure
 
 ```
-infrastructure/
+infra-workload-identity/
 ├── README.md                           # This file
 ├── .gitignore                          # Ignore .terraform/, *.tfstate, etc.
 │
@@ -382,8 +382,8 @@ Options:
 ### Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/your-org/infrastructure.git
-cd infrastructure
+git clone https://github.com/your-org/infra-workload-identity.git
+cd infra-workload-identity
 ```
 
 ### Step 2: Setup State Storage Accounts (One-Time Per Environment)
@@ -1157,7 +1157,7 @@ az role assignment create \
 ### Option 3: State in Git Repository (DON'T DO THIS)
 
 ```
-infrastructure/
+infra-workload-identity/
 ├── terraform/
 │   └── environments/
 │       └── dev/
@@ -1196,7 +1196,7 @@ PROD (rg-prod)
     └── Container: tfstate
         └── terraform.tfstate
 
-infrastructure/ (Git repo)
+infra-workload-identity/ (Git repo)
 ├── terraform/
 │   └── environments/
 │       ├── dev/
